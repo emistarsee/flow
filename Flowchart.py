@@ -1,5 +1,5 @@
 #Sistema di Selezione
-print("     Flowchart:\n 0=lingua\n 1=uguali\n 2=diviso_0\n 3=area rettangolo\n 4=area triangolo\n 5=maggiore-minore\n 6=pari e dispari\n 7=media negativa\n 8=ticket\n 9=minmaxmw\n 10=510100\n 11=mediaw")
+print("Flowchart:\n 0=lingua\n 1=uguali\n 2=diviso_0\n 3=area rettangolo\n 4=area triangolo\n 5=maggiore-minore\n 6=pari e dispari\n 7=media negativa\n 8=ticket\n 9=minmaxmw\n 10=510100\n 11=mediaw")
 seleziona = input("Seleziona Flowchart: ")
 
 #Flowchart
